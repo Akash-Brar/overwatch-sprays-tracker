@@ -5147,7 +5147,7 @@
     "owned": true
   },
   "0000000015BB.0A5": {
-    "owned": false
+    "owned": true
   },
   "00000000027E.0A5": {
     "owned": true
@@ -7498,6 +7498,282 @@
     "owned": true
   },
   "00000000D432.0A5": {
+    "owned": true
+  },
+  "000000000C61.0A5": {
+    "owned": true
+  },
+  "00000000072D.0A5": {
+    "owned": true
+  },
+  "00000000072F.0A5": {
+    "owned": true
+  },
+  "0000000002D7.0A5": {
+    "owned": true
+  },
+  "0000000054A0.0A5": {
+    "owned": true
+  },
+  "00000000549F.0A5": {
+    "owned": true
+  },
+  "000000000538.0A5": {
+    "owned": true
+  },
+  "000000007E72.0A5": {
+    "owned": true
+  },
+  "000000007E75.0A5": {
+    "owned": true
+  },
+  "000000006557.0A5": {
+    "owned": true
+  },
+  "00000000D4B3.0A5": {
+    "owned": true
+  },
+  "0000000051FC.0A5": {
+    "owned": true
+  },
+  "000000005563.0A5": {
+    "owned": true
+  },
+  "00000000D327.0A5": {
+    "owned": true
+  },
+  "000000005499.0A5": {
+    "owned": true
+  },
+  "00000000D4AE.0A5": {
+    "owned": true
+  },
+  "00000000D16D.0A5": {
+    "owned": true
+  },
+  "00000000D5D2.0A5": {
+    "owned": true
+  },
+  "00000000D4A1.0A5": {
+    "owned": true
+  },
+  "00000000549A.0A5": {
+    "owned": true
+  },
+  "00000000D5D3.0A5": {
+    "owned": true
+  },
+  "000000005FCC.0A5": {
+    "owned": true
+  },
+  "000000004CE3.0A5": {
+    "owned": true
+  },
+  "0000000005DF.0A5": {
+    "owned": false
+  },
+  "000000000241.0A5": {
+    "owned": false
+  },
+  "0000000005E4.0A5": {
+    "owned": true
+  },
+  "00000000063E.0A5": {
+    "owned": true
+  },
+  "000000000262.0A5": {
+    "owned": true
+  },
+  "00000000D32B.0A5": {
+    "owned": true
+  },
+  "000000003FA8.0A5": {
+    "owned": true
+  },
+  "000000000B53.0A5": {
+    "owned": true
+  },
+  "000000005498.0A5": {
+    "owned": true
+  },
+  "000000006A1A.0A5": {
+    "owned": true
+  },
+  "00000000C08E.0A5": {
+    "owned": true
+  },
+  "00000000D4A0.0A5": {
+    "owned": true
+  },
+  "00000000130A.0A5": {
+    "owned": true
+  },
+  "000000001308.0A5": {
+    "owned": true
+  },
+  "000000001396.0A5": {
+    "owned": true
+  },
+  "000000001171.0A5": {
+    "owned": true
+  },
+  "0000000002B3.0A5": {
+    "owned": true
+  },
+  "0000000007AA.0A5": {
+    "owned": true
+  },
+  "0000000002BB.0A5": {
+    "owned": true
+  },
+  "0000000002AE.0A5": {
+    "owned": true
+  },
+  "0000000054B7.0A5": {
+    "owned": true
+  },
+  "000000005695.0A5": {
+    "owned": true
+  },
+  "00000000116F.0A5": {
+    "owned": true
+  },
+  "00000000074E.0A5": {
+    "owned": true
+  },
+  "00000000075F.0A5": {
+    "owned": true
+  },
+  "00000000029C.0A5": {
+    "owned": true
+  },
+  "000000004EF2.0A5": {
+    "owned": true
+  },
+  "00000000B7F9.0A5": {
+    "owned": true
+  },
+  "000000000C5A.0A5": {
+    "owned": true
+  },
+  "00000000D4B5.0A5": {
+    "owned": true
+  },
+  "000000007554.0A5": {
+    "owned": true
+  },
+  "000000001083.0A5": {
+    "owned": true
+  },
+  "0000000051EC.0A5": {
+    "owned": true
+  },
+  "000000005565.0A5": {
+    "owned": true
+  },
+  "000000005564.0A5": {
+    "owned": true
+  },
+  "00000000549D.0A5": {
+    "owned": true
+  },
+  "000000000EEB.0A5": {
+    "owned": true
+  },
+  "0000000007DE.0A5": {
+    "owned": true
+  },
+  "0000000002BF.0A5": {
+    "owned": true
+  },
+  "0000000007DF.0A5": {
+    "owned": true
+  },
+  "000000003FB4.0A5": {
+    "owned": true
+  },
+  "00000000D329.0A5": {
+    "owned": true
+  },
+  "000000000CD3.0A5": {
+    "owned": true
+  },
+  "000000000ED0.0A5": {
+    "owned": true
+  },
+  "0000000002E1.0A5": {
+    "owned": true
+  },
+  "000000000814.0A5": {
+    "owned": true
+  },
+  "0000000002FD.0A5": {
+    "owned": true
+  },
+  "0000000001E9.0A5": {
+    "owned": true
+  },
+  "0000000002FA.0A5": {
+    "owned": true
+  },
+  "00000000016C.0A5": {
+    "owned": true
+  },
+  "0000000015C5.0A5": {
+    "owned": true
+  },
+  "000000000171.0A5": {
+    "owned": true
+  },
+  "000000000D3C.0A5": {
+    "owned": true
+  },
+  "000000006968.0A5": {
+    "owned": true
+  },
+  "000000007050.0A5": {
+    "owned": true
+  },
+  "000000000685.0A5": {
+    "owned": true
+  },
+  "000000000D3F.0A5": {
+    "owned": true
+  },
+  "000000000D1D.0A5": {
+    "owned": true
+  },
+  "00000000549E.0A5": {
+    "owned": true
+  },
+  "000000001A2B.0A5": {
+    "owned": true
+  },
+  "000000001A2C.0A5": {
+    "owned": true
+  },
+  "000000004EC7.0A5": {
+    "owned": true
+  },
+  "00000000D4B2.0A5": {
+    "owned": true
+  },
+  "00000000B7F2.0A5": {
+    "owned": true
+  },
+  "00000000116E.0A5": {
+    "owned": true
+  },
+  "000000000291.0A5": {
+    "owned": true
+  },
+  "00000000028B.0A5": {
+    "owned": true
+  },
+  "000000000BE4.0A5": {
+    "owned": true
+  },
+  "00000000D328.0A5": {
     "owned": true
   }
 }
