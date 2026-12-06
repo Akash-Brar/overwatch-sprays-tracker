@@ -102,7 +102,8 @@
       "Genji",
       "Tracer",
       "Winston"
-    ]
+    ],
+    "owned": true
   },
   "000000004BA8.0A5": {
     "unassignedHeroes": []
@@ -1176,7 +1177,8 @@
     "unassignedHeroes": [
       "Genji",
       "Reinhardt"
-    ]
+    ],
+    "owned": true
   },
   "000000007C6F.0A5": {
     "owned": true,
@@ -1271,7 +1273,8 @@
   "00000000C587.0A5": {
     "unassignedHeroes": [
       "Jetpack Cat"
-    ]
+    ],
+    "owned": true
   },
   "00000000C6B8.0A5": {
     "unassignedHeroes": [
@@ -7244,6 +7247,257 @@
     "owned": true
   },
   "00000000755C.0A5": {
+    "owned": true
+  },
+  "000000000C4B.0A5": {
+    "owned": true
+  },
+  "00000000D26F.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Zenyatta"
+    ]
+  },
+  "00000000D26E.0A5": {
+    "unassignedHeroes": [
+      "Cassidy"
+    ],
+    "owned": true
+  },
+  "00000000D26D.0A5": {
+    "unassignedHeroes": [
+      "Junkrat",
+      "Roadhog"
+    ],
+    "owned": true
+  },
+  "00000000D3D0.0A5": {
+    "unassignedHeroes": [
+      "Jetpack Cat"
+    ],
+    "owned": true
+  },
+  "00000000D3D3.0A5": {
+    "unassignedHeroes": [
+      "Lifeweaver"
+    ],
+    "owned": true
+  },
+  "00000000D4B6.0A5": {
+    "unassignedHeroes": [
+      "Anran",
+      "Wuyang"
+    ],
+    "owned": true
+  },
+  "00000000D3D2.0A5": {
+    "unassignedHeroes": [
+      "Symmetra"
+    ],
+    "owned": true
+  },
+  "00000000D4B1.0A5": {
+    "unassignedHeroes": [
+      "Juno",
+      "Mei"
+    ],
+    "owned": true
+  },
+  "00000000D4AF.0A5": {
+    "unassignedHeroes": [
+      "Anran"
+    ],
+    "owned": true
+  },
+  "00000000D3CF.0A5": {
+    "unassignedHeroes": [
+      "Reinhardt"
+    ],
+    "owned": true
+  },
+  "00000000D3D4.0A5": {
+    "unassignedHeroes": [
+      "Torbjörn"
+    ],
+    "owned": true
+  },
+  "00000000D3D1.0A5": {
+    "unassignedHeroes": [
+      "Domina"
+    ],
+    "owned": true
+  },
+  "00000000D4B9.0A5": {
+    "owned": true
+  },
+  "00000000D4B0.0A5": {
+    "owned": true
+  },
+  "00000000D4B8.0A5": {
+    "owned": true
+  },
+  "00000000549B.0A5": {
+    "owned": true
+  },
+  "0000000083D5.0A5": {
+    "owned": true
+  },
+  "00000000C586.0A5": {
+    "owned": true
+  },
+  "00000000D433.0A5": {
+    "unassignedHeroes": [
+      "Vendetta"
+    ],
+    "owned": true
+  },
+  "00000000D4A8.0A5": {
+    "owned": true
+  },
+  "00000000D4A9.0A5": {
+    "owned": true
+  },
+  "00000000D325.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Reaper"
+    ]
+  },
+  "00000000D435.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Doomfist"
+    ]
+  },
+  "00000000D326.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Bastion"
+    ]
+  },
+  "00000000D32C.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Symmetra"
+    ]
+  },
+  "00000000D324.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Ashe"
+    ]
+  },
+  "00000000D434.0A5": {
+    "owned": true,
+    "unassignedHeroes": [
+      "Sojourn",
+      "Tracer",
+      "Winston"
+    ]
+  },
+  "000000000EDA.0A5": {
+    "owned": true
+  },
+  "000000000AB4.0A5": {
+    "owned": true
+  },
+  "000000000AB6.0A5": {
+    "owned": true
+  },
+  "000000000AA3.0A5": {
+    "owned": true
+  },
+  "000000000D27.0A5": {
+    "owned": true
+  },
+  "000000002475.0A5": {
+    "owned": true
+  },
+  "0000000047D0.0A5": {
+    "owned": true
+  },
+  "0000000024CE.0A5": {
+    "owned": true
+  },
+  "0000000024CF.0A5": {
+    "owned": true
+  },
+  "0000000024D0.0A5": {
+    "owned": true
+  },
+  "000000007968.0A5": {
+    "owned": true
+  },
+  "00000000D32A.0A5": {
+    "owned": true
+  },
+  "000000002840.0A5": {
+    "owned": true
+  },
+  "000000000606.0A5": {
+    "owned": true
+  },
+  "00000000D4B4.0A5": {
+    "owned": true
+  },
+  "00000000D32D.0A5": {
+    "owned": true
+  },
+  "0000000018DD.0A5": {
+    "owned": true
+  },
+  "00000000466A.0A5": {
+    "owned": true
+  },
+  "0000000016FB.0A5": {
+    "owned": true
+  },
+  "0000000016F6.0A5": {
+    "owned": true
+  },
+  "0000000016FE.0A5": {
+    "owned": true
+  },
+  "00000000D32E.0A5": {
+    "owned": true
+  },
+  "000000005566.0A5": {
+    "owned": true
+  },
+  "00000000116D.0A5": {
+    "owned": true
+  },
+  "000000001B00.0A5": {
+    "owned": true
+  },
+  "000000001B02.0A5": {
+    "owned": true
+  },
+  "000000001B03.0A5": {
+    "owned": true
+  },
+  "000000000D17.0A5": {
+    "owned": true
+  },
+  "00000000549C.0A5": {
+    "owned": true
+  },
+  "00000000AAC2.0A5": {
+    "owned": true
+  },
+  "00000000D270.0A5": {
+    "owned": true
+  },
+  "00000000D30F.0A5": {
+    "owned": true
+  },
+  "0000000011BF.0A5": {
+    "owned": true
+  },
+  "0000000011C1.0A5": {
+    "owned": true
+  },
+  "00000000D432.0A5": {
     "owned": true
   }
 }
